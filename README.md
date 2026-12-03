@@ -2,6 +2,11 @@
 
 Aplicación web para analizar cultivos con **SAM 3** (`tepirale/sam3-ONNX`, variante `q4`), segmentación por texto.
 
+## Integrantes
+
+- Carlos Villada
+- Nicolai Potes
+
 | Pestaña | Qué hace |
 |---|---|
 | 🌱 **Salud del cultivo** | Foto de campo → separa plantas y suelo → dice si la vegetación está sana, estresada o el terreno árido. |
